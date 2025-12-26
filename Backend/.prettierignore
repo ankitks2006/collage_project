@@ -1,0 +1,10 @@
+**/.git
+**/.svn
+**/.hg
+**/node_modules
+**/.env
+**/.gitignore
+.env
+.env*
+./env/
+./node_modules
